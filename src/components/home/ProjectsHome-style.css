@@ -1,0 +1,493 @@
+.projects {
+    padding-left: 5rem;
+    padding-right: 5rem;
+    padding-top: 10rem;
+}
+
+
+/* .projectshome-title-text {
+    font-size: 2.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5rem;
+} */
+
+.projects-img {
+    width: 50vw;
+    height: 25rem;
+    padding: 1rem;
+}
+
+.slide-content:hover .projects-texts {
+    top: 60%;
+    transition-property: all;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 0.8s;
+}
+
+.slide-content {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    transform: translateX(-13px);
+}
+
+.projects .swiper-pagination {
+    bottom: -10px !important;
+    text-align: center;
+}
+
+.projects .swiper-pagination-bullet {
+    transform: translate(0px, 0px);
+    color: #000;
+    opacity: 1;
+    background: transparent;
+    outline: #999 solid 1px;
+    margin: 0 5px;
+}
+
+.projects .swiper-pagination-bullet-active {
+    background-color: #b19777;
+}
+
+.projects .swiper-container {
+    width: 100%;
+    padding: 0;
+}
+
+.Interior {
+    text-transform: uppercase;
+    font-size: 20px;
+    color: #b19777;
+    margin-top: 0px;
+    letter-spacing: 5px;
+    z-index: 100;
+}
+
+.black-div {
+    width: 94.1%;
+    height: 22.75rem;
+    background-color: rgba(0, 0, 0, 0.25);
+    position: absolute;
+    margin-left: 17px;
+    margin-top: 17px;
+    opacity: 1;
+    transition: opacity 0.5s ease-in-out;
+}
+
+.black-div:hover {
+    opacity: 0;
+}
+
+.more-black-div {
+    width: 94.1%;
+    height: 22.75rem;
+    background-color: rgba(0, 0, 0, 0.5);
+    position: absolute;
+    margin-left: 15px;
+    margin-top: 17px;
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+}
+
+.more-black-div:hover {
+    opacity: 1 !important;
+}
+
+.h5-text {
+    text-transform: uppercase;
+    font-size: 20px;
+    color: white;
+    letter-spacing: 10px;
+    margin-top: 10px;
+    z-index: 100;
+    width: 20rem;
+}
+
+.projects-texts {
+    transition-property: all;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 150ms;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    z-index: 100;
+    position: absolute;
+    top: 75%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.projects-texts>h5,
+h6 {
+    font-weight: 300;
+}
+
+.slide-content:hover .line {
+    transition-property: all;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 0.8s;
+    top: 20%;
+    z-index: 100;
+    height: 110%;
+}
+
+.line {
+    width: 1px;
+    height: 130px;
+    background: #999;
+    z-index: 100;
+    position: absolute;
+    transform: translate3d(0px, 0px, 0px) rotate(90deg);
+    transition-property: all;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 150ms;
+    top: 70%;
+}
+
+.arrow {
+    position: absolute;
+    transition-property: all;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 0.4s;
+    left: 45%;
+    top: 94%;
+    font-size: 40px;
+    color: white;
+    cursor: pointer;
+    font-weight: 300;
+}
+
+.arrow:hover {
+    color: #b19777;
+}
+
+.slide-content:hover .arrow {
+    transition-property: all;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 0.4s;
+    top: 75%;
+}
+
+::-moz-selection {
+    /* Code for Firefox */
+    color: #777;
+    background: rgba(0, 0, 0, 0.25);
+}
+
+::selection {
+    color: #777;
+    background: rgba(0, 0, 0, 0.25);
+}
+
+
+/* Responsive */
+
+.container {
+    max-width: 100%;
+}
+
+@media only screen and (max-width: 400px) {
+    html {
+        font-size: 14px;
+    }
+    .black-div {
+        width: 83%;
+    }
+    .more-black-div {
+        width: 84%;
+    }
+    .h5-text {
+        font-size: 5px;
+        letter-spacing: 3px;
+    }
+    .Interior {
+        font-size: 3px;
+        letter-spacing: 2px;
+    }
+    .line {
+        height: 10%;
+        top: 80%;
+    }
+    .slide-content:hover .line {
+        height: 20%;
+        top: 55%;
+    }
+    .arrow {
+        font-size: 12px;
+        transition-property: all;
+        transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+        transition-duration: .1s;
+        left: 45%;
+        top: 94%;
+    }
+}
+
+@media only screen and (min-width: 401px) and (max-width: 513px) {
+    .black-div {
+        width: 83%;
+    }
+    .more-black-div {
+        width: 84%;
+    }
+    .h5-text {
+        font-size: 7px;
+    }
+    .Interior {
+        font-size: 5px;
+    }
+    .line {
+        height: 30%;
+    }
+    .slide-content:hover .line {
+        height: 40%;
+        top: 50%;
+    }
+    .arrow {
+        font-size: 12px;
+        transition-property: all;
+        transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+        transition-duration: .1s;
+        left: 45%;
+        top: 94%;
+    }
+}
+
+@media only screen and (min-width: 514px) and (max-width: 769px) {
+    html {
+        font-size: 16px;
+    }
+    .black-div {
+        width: 85.8%;
+    }
+    .more-black-div {
+        width: 86.1%;
+    }
+    .h5-text {
+        font-size: 7px;
+    }
+    .Interior {
+        font-size: 5px;
+    }
+    .line {
+        height: 30%;
+    }
+    .slide-content:hover .line {
+        height: 40%;
+        top: 50%;
+    }
+    .arrow {
+        font-size: 12px;
+        transition-property: all;
+        transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+        transition-duration: .1s;
+        left: 45%;
+        top: 94%;
+    }
+}
+
+@media only screen and (min-width: 770px) and (max-width: 863px) {
+    html {
+        font-size: 8px;
+    }
+}
+
+@media only screen and (min-width: 864px) and (max-width: 910px) {
+    html {
+        font-size: 9px;
+    }
+    .projects-texts>h5,
+    h6 {
+        width: 200rem;
+    }
+    .more-black-div {
+        width: 94.2%;
+        height: 22.75rem;
+        margin-left: 11px;
+        margin-top: 10px;
+    }
+    .black-div {
+        width: 94.1%;
+        height: 22.99rem;
+        margin-left: 11px;
+        margin-top: 10px;
+    }
+    .line {
+        top: 65%;
+    }
+    .arrow {
+        font-size: 20px;
+        transition-property: all;
+        transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+        transition-duration: 0.6s;
+        left: 45%;
+        top: 94%;
+    }
+    .h5-text {
+        font-size: 12px;
+    }
+    .Interior {
+        font-size: 10px;
+    }
+}
+
+@media only screen and (min-width: 910px) and (max-width: 976px) {
+    html {
+        font-size: 10px;
+    }
+}
+
+@media only screen and (min-width: 977px) and (max-width: 993px) {
+    html {
+        font-size: 10px;
+    }
+}
+
+@media only screen and (min-width: 994px) and (max-width: 1023px) {
+    html {
+        font-size: 10px;
+    }
+}
+
+@media only screen and (min-width: 1024px) and (max-width: 1099px) {
+    html {
+        font-size: 10px;
+    }
+    .projects-texts>h5,
+    h6 {
+        width: 200rem;
+    }
+    .more-black-div {
+        width: 94.2%;
+        height: 22.75rem;
+        margin-left: 11px;
+        margin-top: 10px;
+    }
+    .black-div {
+        width: 94.1%;
+        height: 22.99rem;
+        margin-left: 12px;
+        margin-top: 10px;
+    }
+    .line {
+        top: 65%;
+    }
+}
+
+@media only screen and (min-width: 1100px) and (max-width: 1250px) {
+    html {
+        font-size: 11px;
+    }
+    .projects-texts>h5 {
+        width: 200rem;
+    }
+    .black-div {
+        width: 95.1%;
+        height: 22.75rem;
+        margin-left: 11px;
+        margin-top: 12px;
+    }
+    .more-black-div {
+        margin-top: 12px;
+    }
+    .line {
+        top: 65%;
+    }
+}
+
+@media only screen and (min-width: 1251px) and (max-width: 1281px) {
+    html {
+        font-size: 12px;
+    }
+}
+
+@media only screen and (min-width: 1282px) and (max-width: 1365px) {
+    html {
+        font-size: 13px;
+    }
+}
+
+@media only screen and (min-width: 1366px) and (max-width: 1400px) {
+    html {
+        font-size: 14px;
+    }
+    .black-div {
+        width: 94%;
+        height: 93.1%;
+        margin-left: 12px;
+        margin-top: 12px;
+    }
+}
+
+@media only screen and (min-width: 1401px) and (max-width: 1534px) {
+    html {
+        font-size: 15px;
+    }
+}
+
+@media only screen and (min-width: 1535px) and (max-width: 1600px) {
+    html {
+        font-size: 16px;
+    }
+}
+
+@media only screen and (min-width: 1601px) and (max-width: 1800px) {
+    html {
+        font-size: 17px;
+    }
+}
+
+@media only screen and (min-width: 1801px) and (max-width: 2000px) {
+    html {
+        font-size: 18px;
+    }
+}
+
+@media only screen and (min-width: 2001px) and (max-width: 2200px) {
+    html {
+        font-size: 20px;
+    }
+}
+
+@media only screen and (min-width: 2201px) and (max-width: 2500px) {
+    html {
+        font-size: 22px;
+    }
+}
+
+@media only screen and (min-width: 2501px) and (max-width: 2800px) {
+    html {
+        font-size: 26px;
+    }
+}
+
+@media only screen and (min-width: 2801px) and (max-width: 3000px) {
+    html {
+        font-size: 30px;
+    }
+}
+
+@media only screen and (min-width: 3001px) and (max-width: 3200px) {
+    html {
+        font-size: 34px;
+    }
+    .container {
+        max-width: 100%;
+    }
+}
+
+@media only screen and (min-width: 3201px) and (max-width: 35000px) {
+    html {
+        font-size: 40px;
+    }
+}
+
+@media only screen and (min-width: 3501px) {
+    html {
+        font-size: 50px;
+    }
+}

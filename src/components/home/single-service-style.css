@@ -1,0 +1,18 @@
+.swiper-pagination {
+    display: flex;
+    justify-content: center;
+}
+
+.swiper-pagination-bullet {
+    width: 8px;
+    height: 8px;
+    background: transparent;
+    border: 1px solid #999;
+    opacity: 1;
+    margin: 0 3px;
+}
+
+.swiper-pagination-bullet-active {
+    background-color: #b19777;
+    border: none;
+}

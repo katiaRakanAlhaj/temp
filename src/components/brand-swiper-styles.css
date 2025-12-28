@@ -1,0 +1,265 @@
+.brand .swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    background: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.brand .swiper-slide img {
+    display: block;
+    width: 5.5rem;
+    height: 5.5rem;
+    object-fit: cover;
+}
+
+.button-container {
+    position: fixed;
+    /* Use fixed positioning */
+    bottom: 20px;
+    /* Distance from the bottom */
+    right: 20px;
+    /* Distance from the right */
+    z-index: 1000;
+    /* Ensure it appears above other elements */
+}
+
+.buy-now {
+    z-index: 1;
+    color: white;
+    border: 2px solid white;
+    width: -moz-fit-content;
+    width: fit-content;
+    padding: 10px 20px 10px 20px;
+    font-weight: 300;
+    text-transform: uppercase;
+    transition: background-color 0.5s ease;
+}
+
+.buy-now:hover {
+    background-color: #fff;
+    color: #000;
+}
+
+.corner1,
+.corner2 {
+    margin-top: 60px;
+    position: absolute;
+    width: 70px;
+    height: 70px;
+    border-top: 1px solid;
+    border-right: 1px solid;
+    border-color: rgba(255, 255, 255, 0.2);
+    z-index: 100;
+    margin-left: 91%;
+}
+
+.corner2 {
+    transform: rotate(90deg);
+    margin-top: 50%;
+}
+
+
+/* Responsive of the Button */
+
+.container {
+    max-width: 100%;
+}
+
+@media only screen and (max-width: 400px) {
+    html {
+        font-size: 14px;
+    }
+    .corner1,
+    .corner2 {
+        display: none;
+    }
+}
+
+@media only screen and (max-width: 512px) {
+    html {
+        font-size: 14px;
+    }
+    .corner1,
+    .corner2 {
+        display: none;
+    }
+}
+
+@media only screen and (min-width: 613px) and (max-width: 767px) {
+    .text-end {
+        margin-top: -5rem;
+    }
+    #arch-text {
+        margin-top: 65px;
+    }
+    .corner1,
+    .corner2 {
+        display: none;
+    }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 769px) {
+    html {
+        font-size: 16px;
+    }
+    .text-end {
+        margin-top: -5rem;
+    }
+    #arch-text {
+        margin-top: 65px;
+    }
+    .corner1,
+    .corner2 {
+        display: none;
+    }
+}
+
+@media only screen and (min-width: 770px) and (max-width: 863px) {
+    html {
+        font-size: 8px;
+    }
+}
+
+@media only screen and (min-width: 864px) and (max-width: 910px) {
+    html {
+        font-size: 9px;
+    }
+    .buy-now {
+        margin-top: -13rem;
+        /* margin-left: -5rem; */
+    }
+    .corner1,
+    .corner2 {
+        margin-left: 85%;
+    }
+    .corner2 {
+        margin-top: 45%;
+    }
+}
+
+@media only screen and (min-width: 994px) and (max-width: 1023px) {
+    html {
+        font-size: 10px;
+    }
+}
+
+@media only screen and (min-width: 1024px) and (max-width: 1099px) {
+    html {
+        font-size: 10px;
+    }
+    .buy-now {
+        margin-top: -10rem;
+    }
+    .corner2 {
+        margin-top: 45%;
+    }
+    .corner1,
+    .corner2 {
+        margin-left: 87%;
+    }
+}
+
+@media only screen and (min-width: 1100px) and (max-width: 1250px) {
+    html {
+        font-size: 11px;
+    }
+    .buy-now {}
+}
+
+@media only screen and (min-width: 1251px) and (max-width: 1281px) {
+    html {
+        font-size: 12px;
+    }
+}
+
+@media only screen and (min-width: 1282px) and (max-width: 1365px) {
+    html {
+        font-size: 13px;
+    }
+}
+
+@media only screen and (min-width: 1366px) and (max-width: 1400px) {
+    html {
+        font-size: 14px;
+    }
+    .buy-now {
+        margin-top: -40px;
+    }
+}
+
+@media only screen and (min-width: 1401px) and (max-width: 1534px) {
+    html {
+        font-size: 15px;
+    }
+}
+
+@media only screen and (min-width: 1535px) and (max-width: 1600px) {
+    html {
+        font-size: 16px;
+    }
+}
+
+@media only screen and (min-width: 1601px) and (max-width: 1800px) {
+    html {
+        font-size: 17px;
+    }
+    .buy-now {
+        margin-top: 25px;
+    }
+}
+
+@media only screen and (min-width: 1801px) and (max-width: 2000px) {
+    html {
+        font-size: 18px;
+    }
+    .buy-now {
+        margin-top: 50px;
+    }
+}
+
+@media only screen and (min-width: 2001px) and (max-width: 2200px) {
+    html {
+        font-size: 20px;
+    }
+}
+
+@media only screen and (min-width: 2201px) and (max-width: 2500px) {
+    html {
+        font-size: 22px;
+    }
+}
+
+@media only screen and (min-width: 2501px) and (max-width: 2800px) {
+    html {
+        font-size: 26px;
+    }
+}
+
+@media only screen and (min-width: 2801px) and (max-width: 3000px) {
+    html {
+        font-size: 30px;
+    }
+}
+
+@media only screen and (min-width: 3001px) and (max-width: 3200px) {
+    html {
+        font-size: 34px;
+    }
+    .container {
+        max-width: 100%;
+    }
+}
+
+@media only screen and (min-width: 3201px) and (max-width: 35000px) {
+    html {
+        font-size: 40px;
+    }
+}
+
+@media only screen and (min-width: 3501px) {
+    html {
+        font-size: 50px;
+    }
+}

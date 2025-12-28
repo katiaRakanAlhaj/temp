@@ -1,0 +1,28 @@
+/*
+turn to taiwlind
+.scroll-progress-circle {
+    z-index: 999;
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    width: 3.2rem;
+    height: 3.2rem;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+} */
+
+
+/* .progress-ring {
+    position: absolute;
+    transform: rotate(-90deg);
+} */
+
+
+/* .progress-ring__circle {
+    transition: stroke-dashoffset 0.35s;
+    transform-origin: 50% 50%;
+    stroke-linecap: round;
+} */
